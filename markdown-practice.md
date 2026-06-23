@@ -50,4 +50,33 @@ greet("World")
 
 ## Blockquote
 
-> "The best way to learn programming is by building projects and practicing consistently."
+> "The best way to learn AI is by building projects and practicing consistently."
+## About Me
+
+Hello! My name is **Travis Timothy**, and I am a student learning *artificial intelligence* and web development.
+
+### My Interests
+
+* Coding
+* Technology
+* Problem-solving
+
+### My Current Goals
+
+* [x] Create a GitHub account
+* [x] Learn basic Git commands
+* [ ] Build a portfolio website
+* [ ] Contribute to an open-source project
+
+### Favorite Resources
+
+| Resource     | Purpose                  | Link                          |
+| ------------ | ------------------------ | ----------------------------- |
+| GitHub       | Code hosting             | https://github.com            |
+| MDN Web Docs | Learning web development | https://developer.mozilla.org |
+
+One command I use often is `git status` to check the state of my repository.
+
+Visit my GitHub profile: https://github.com/yourusername
+
+> "Every expert was once a beginner."
